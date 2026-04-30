@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test API Localisation</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        form { max-width: 400px; background: #f4f4f4; padding: 20px; border-radius: 8px; }
+        div { margin-bottom: 10px; }
+        label { display: block; }
+        input { width: 100%; padding: 8px; }
+        button { background: #007bff; color: white; border: none; padding: 10px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Simuler l'envoi d'une position</h2>
+    <form action="createPosition.php" method="POST">
+        <div>
+            <label>Latitude :</label>
+            <input type="text" name="latitude" value="31.6295">
+        </div>
+        <div>
+            <label>Longitude :</label>
+            <input type="text" name="longitude" value="-7.9811">
+        </div>
+        <div>
+            <label>Date (Y-m-d H:i:s) :</label>
+            <input type="text" name="date_position" value="2023-10-27 10:00:00">
+        </div>
+        <div>
+            <label>IMEI / ID Appareil :</label>
+            <input type="text" name="imei" value="TEST_BROWSER_001">
+        </div>
+        <button type="submit">Envoyer au serveur</button>
+    </form>
+    <br>
+    <a href="index.php">Voir l'historique des positions</a>
+</body>
+</html>
